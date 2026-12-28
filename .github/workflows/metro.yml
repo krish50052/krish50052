@@ -1,0 +1,44 @@
+name: Refresh Commit Metro
+
+on:
+  schedule:
+    - cron: '13,43 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/metro.yml
+      - .github/metro/**
+      - assets/about-dark.svg
+
+permissions:
+  contents: write
+
+concurrency:
+  group: commit-metro
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Read public GitHub data and build both themes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/metro/update.py
+      - name: Publish only changed graphics
+        run: |
+          git add -- assets/metro/*.svg
+          if git diff --cached --quiet; then
+            echo "Commit Metro is already current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Commit Metro from public GitHub activity'
+          git push origin HEAD:main
