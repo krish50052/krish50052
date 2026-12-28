@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=krish50052&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=krish50052&amp;mode=dark&amp;v=2026-12-28" width="100%" alt="@krish50052’s repositories on the JavaScript, Java, HTML and C# metro lines" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metro/map-light.svg" />
+  <img src="./assets/metro/map-dark.svg" width="100%" alt="@krish50052’s public projects as metro stations, grouped by primary language" />
 </picture>
 
 <sub>Every line is a language I write. Every stop is one of my projects.</sub>
@@ -15,13 +15,13 @@
 <a href="https://github.com/krish50052/Bank_Management_System"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/Bank_Management_System-light.svg" /><img src="./assets/Bank_Management_System-dark.svg" width="49%" alt="Bank_Management_System — Try ATM transactions in a Java Swing simulator that stores account data in MySQL." /></picture></a> <a href="https://github.com/krish50052/Survey_System"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/Survey_System-light.svg" /><img src="./assets/Survey_System-dark.svg" width="49%" alt="Survey_System — Create and publish a survey, then watch the charts update as responses come in." /></picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-stack?username=krish50052&amp;mode=light&amp;v=2026-12-28" />
-  <img src="https://www.gitskins.com/api/section/metro-stack?username=krish50052&amp;mode=dark&amp;v=2026-12-28" width="100%" alt="Languages used across my projects, including JavaScript, CSS, HTML, Java and C#" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metro/stack-light.svg" />
+  <img src="./assets/metro/stack-dark.svg" width="100%" alt="Top languages by code size, public project count and stars" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-log?username=krish50052&amp;mode=light&amp;v=2026-12-28" />
-  <img src="https://www.gitskins.com/api/section/metro-log?username=krish50052&amp;mode=dark&amp;v=2026-12-28" width="100%" alt="My GitHub contributions over the past 26 weeks, current streak, longest streak and yearly total" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metro/log-light.svg" />
+  <img src="./assets/metro/log-dark.svg" width="100%" alt="My GitHub contributions over the past 26 weeks, current streak, longest streak and yearly total" />
 </picture>
 
 <a href="https://github.com/krish50052">GitHub</a> · <a href="https://github.com/krish50052?tab=repositories">All repositories</a>
