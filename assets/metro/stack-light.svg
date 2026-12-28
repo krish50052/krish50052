@@ -32,29 +32,29 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 <text x="68" y="110" font-size="15" font-weight="700" text-anchor="start" >JavaScript</text>
 <rect x="230" y="96" width="540" height="16" fill="#d1d9e0" rx="8" />
 <rect x="230" y="96" width="540" height="16" fill="#9d923b" rx="8" class="grow"/>
-<text x="844" y="110" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">35%</text>
+<text x="844" y="110" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">34%</text>
 <rect x="36" y="129" width="22" height="22" fill="#e34c26" rx="5" />
 <use href="#lg-html5" x="40" y="133" width="14" height="14" fill="#fff"/>
 <text x="68" y="146" font-size="15" font-weight="700" text-anchor="start" >HTML</text>
 <rect x="230" y="132" width="540" height="16" fill="#d1d9e0" rx="8" />
-<rect x="230" y="132" width="405" height="16" fill="#e34c26" rx="8" class="grow"/>
+<rect x="230" y="132" width="416" height="16" fill="#e34c26" rx="8" class="grow"/>
 <text x="844" y="146" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">26%</text>
 <rect x="36" y="165" width="22" height="22" fill="#663399" rx="5" />
 <use href="#lg-css3" x="40" y="169" width="14" height="14" fill="#fff"/>
 <text x="68" y="182" font-size="15" font-weight="700" text-anchor="start" >CSS</text>
 <rect x="230" y="168" width="540" height="16" fill="#d1d9e0" rx="8" />
-<rect x="230" y="168" width="362" height="16" fill="#663399" rx="8" class="grow"/>
-<text x="844" y="182" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">23%</text>
+<rect x="230" y="168" width="382" height="16" fill="#663399" rx="8" class="grow"/>
+<text x="844" y="182" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">24%</text>
 <rect x="36" y="201" width="22" height="22" fill="#b07219" rx="5" />
 <use href="#lg-openjdk" x="40" y="205" width="14" height="14" fill="#fff"/>
 <text x="68" y="218" font-size="15" font-weight="700" text-anchor="start" >Java</text>
 <rect x="230" y="204" width="540" height="16" fill="#d1d9e0" rx="8" />
-<rect x="230" y="204" width="185" height="16" fill="#b07219" rx="8" class="grow"/>
-<text x="844" y="218" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">12%</text>
+<rect x="230" y="204" width="179" height="16" fill="#b07219" rx="8" class="grow"/>
+<text x="844" y="218" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">11%</text>
 <rect x="36" y="237" width="22" height="22" fill="#7355dd" rx="5" />
 <use href="#lg-dotnet" x="40" y="241" width="14" height="14" fill="#fff"/>
 <text x="68" y="254" font-size="15" font-weight="700" text-anchor="start" >C#</text>
 <rect x="230" y="240" width="540" height="16" fill="#d1d9e0" rx="8" />
-<rect x="230" y="240" width="30" height="16" fill="#7355dd" rx="8" class="grow"/>
+<rect x="230" y="240" width="29" height="16" fill="#7355dd" rx="8" class="grow"/>
 <text x="844" y="254" font-size="14" font-weight="700" text-anchor="end" fill="#59636e">2%</text>
 </svg>
