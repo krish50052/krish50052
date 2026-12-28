@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore my public GitHub projects as metro stations, with a line for each language and a chart of recent contributions.">
+<title>Commit Metro | Krrish Choure</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{background:#f5f6f9;color:#1f2328;font:16px/1.5 system-ui,sans-serif;margin:auto;width:min(96%,960px);padding:24px 12px}header,footer{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;padding:12px 0}a{color:inherit;text-underline-offset:4px}b{letter-spacing:-.04em;font-size:21px}h1{font:700 clamp(36px,6vw,66px)/1.08 system-ui;letter-spacing:-.065em;margin:26px 0 6px}p{margin:0 0 24px}picture{display:block;border-radius:18px;overflow:auto;border:1px solid #8994a733;background:white;padding:12px;margin-bottom:18px}img{display:block;width:100%;min-width:645px}footer{font-size:14px}i{color:#196bff;font-style:normal}small{display:none}@media(max-width:710px){small{display:block;font-size:13px;margin-bottom:12px}}@media(prefers-color-scheme:dark){body{background:#0d1117;color:#f0f6fc}picture{background:#0d1117}i{color:#60a4ff}}
+</style></head>
+<body>
+<header><b><i>◉─◉</i> Commit Metro</b><a href="https://github.com/krish50052">GitHub profile ↗</a></header>
+<main><h1>Krrish Choure’s projects</h1><p>Each line is a language. Every stop is a public repository.</p>
+<small>Swipe across each panel to explore →</small>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro/map-dark.svg"><img alt="Public GitHub project map by language" src="assets/metro/map-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro/stack-dark.svg"><img alt="Project language breakdown" src="assets/metro/stack-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/metro/log-dark.svg"><img alt="Contribution history and streaks" src="assets/metro/log-light.svg"></picture>
+</main>
+<footer><a href="https://krrish-choure.vercel.app/">Krrish Choure’s portfolio ↗</a><a href="https://github.com/krish50052?tab=repositories">All repositories ↗</a><a href="https://www.gitskins.com/readme-generator">Inspired by GitSkins ↗</a></footer>
+<script>
+for (const picture of document.querySelectorAll('picture')) {
+  const img=picture.querySelector('img'), path=img.getAttribute('src'), mode=matchMedia('(prefers-color-scheme:dark)');
+  const refresh=()=>{
+    const probe=new Image(),name=mode.matches?path.replace('-light','-dark'):path;
+    probe.onload=()=>{if(mode.matches===name.includes('-dark')){picture.querySelector('source').srcset=probe.src;img.src=probe.src}};
+    probe.src='https://raw.githubusercontent.com/krish50052/krish50052/main/'+name;
+  };
+  mode.addEventListener('change',refresh);refresh();
+}
+</script>
+</body></html>

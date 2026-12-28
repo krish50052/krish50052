@@ -24,6 +24,6 @@
   <img src="./assets/metro/log-dark.svg" width="100%" alt="My GitHub contributions over the past 26 weeks, current streak, longest streak and yearly total" />
 </picture>
 
-<a href="https://github.com/krish50052">GitHub</a> · <a href="https://github.com/krish50052?tab=repositories">All repositories</a>
+<a href="https://krrish-choure.vercel.app/">Portfolio</a> · <a href="https://github.com/krish50052">GitHub</a> · <a href="https://github.com/krish50052?tab=repositories">All repositories</a>
 
 <sub>Commit Metro · every line is a language, every stop a project · made with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub>
