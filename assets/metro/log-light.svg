@@ -197,6 +197,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
 <rect x="420" y="182" width="13" height="13" rx="3" fill="#f2f5f8" class="appear" style="animation-delay:0.97s"><title>2026-12-26 · 0</title></rect>
 <rect x="436" y="86" width="13" height="13" rx="3" fill="#f2f5f8" class="appear" style="animation-delay:0.97s"><title>2026-12-27 · 0</title></rect>
 <rect x="436" y="102" width="13" height="13" rx="3" fill="#47246b" class="appear" style="animation-delay:0.98s"><title>2026-12-28 · 44</title></rect>
+<rect x="436" y="118" width="13" height="13" rx="3" fill="#f2f5f8" class="appear" style="animation-delay:0.98s"><title>2026-12-29 · 0</title></rect>
 <text x="520" y="92" font-size="11.5" font-weight="400" text-anchor="start" class="mono" fill="#59636e">RUNNING FOR</text>
 <text x="520" y="118" font-size="22" font-weight="800" text-anchor="start" class="appear">1 day</text>
 <text x="520" y="148" font-size="11.5" font-weight="400" text-anchor="start" class="mono" fill="#59636e">LONGEST SERVICE</text>
